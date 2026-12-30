@@ -1,0 +1,59 @@
+# Where Did the Review Time Go?
+
+**Allocating Recorded Translation Time Across Documents**  
+[Musa Emin Ozdem](https://orcid.org/0009-0002-9130-9101) · ScienceToStartup · STS-KW-2026-01 · 29 December 2026
+
+[Read the seven-page report](paper/paper.pdf) · [Research page](https://sciencetostartup.com/research/economically-valuable-knowledge-work/) · [Aggregate data](https://huggingface.co/datasets/muse26/translation-review-time) · [Report DOI](https://doi.org/10.5281/zenodo.25777078)
+
+A Dutch draft came back without a single change in the four sentences retained for analysis. The clock showed 230 seconds. Counting edits alone assigns that file no time, yet edits came closer than source words across its batch. This repository lets you check that apparent contradiction and find the smallest shifts that would change the ranking.
+
+## The decision
+
+Suppose you have an accurate total for a batch of work. Can you recover the split among documents from their lengths or from how much they changed? Give each rule the same recorded total. For each document compare the time assigned and the time logged. Sum just the excesses. Divide by the batch total. Pool across batches in proportion to recorded time.
+
+| Workload | Assignments | Source words | Word edits | Equal blend |
+|---|---:|---:|---:|---:|
+| DivEMT, event clock | 1,284 | 23.91% | 21.30% | 20.57% |
+| QE4PE, document clock | 1,104 | 17.56% | 18.16% | 15.64% |
+| Same QE4PE files, sum of segment clocks | 1,104 | 22.33% | 20.45% | 19.72% |
+
+A smaller percentage means less time has to change files. The last two rows refer to the same assignments. The two clocks can overlap or miss different intervals. Holding every editor’s total fixed and using segment shares still switches the preferred rule. An exact [sensitivity calculation](results/margin.json) shows that just 0.302% of QE4PE document time, if moved in a particular way, can tie the rules. This is a mathematical minimum under continuous allocation, with no assumption that actual logs contain such errors.
+
+We chose five percentage points as an illustrative difference before calculating the first comparison. Neither primary gap crossed it. Assigning a recorded hour differently saves no labor. These tables measure neither translation quality nor productivity gains, billing, fair pay, active attention or the effect of an AI tool on employees.
+
+## Run the checks
+
+Use CPython 3.11 and the standard library. No account, API key, model or installation is required.
+
+```sh
+git clone --branch v1.0.0 https://github.com/tirtilaklak/knowledge-work.git
+cd knowledge-work
+python3 -B -m unittest discover -s tests -v
+python3 -B reproduce.py
+```
+
+Tests use the included derived files. The full replay fetches two public data tables and 24 event logs, about 192 MB in total, checks their SHA-256 digests and byte-compares all 18 result files. Use an ordinary network connection that can reach Hugging Face. The script uses a temporary directory. No source strings or participant contact information are printed. Do not commit original data.
+
+For an offline run, put the two inputs named in [sources.csv](replication/sources.csv) in one directory and the 24 log files in another, using the exact filenames.
+
+```sh
+python3 -B reproduce.py --data /path/to/tables --logs /path/to/logs
+```
+
+A checksum mismatch stops the replay. Verify the revision and any access error before changing inputs. An updated dataset should be an explicitly documented new analysis. [Detailed reproduction](replication/README.md) explains the unusual clocks, exclusions, file ordering and diagnostics.
+
+## Read evidence in order
+
+1. [Primary plan](PROTOCOL.md), [additional comparison](replication/EXTERNAL-PLAN.md) and [later sensitivity plan](docs/clock-plan.md). The local time files and hashes are process records. None is a preregistration or evidence of an independently held-out test. Paths in their original checks refer to the working layout.
+2. [Data dictionary](docs/dictionary.md) and [prior work](docs/sources.md). Identify the unit, the clock and the documents removed before comparing groups.
+3. [DivEMT code](src/replay.py) computes half the sum of absolute deviations. [A separately written check](replication/check.py) uses exact positive surpluses and repeats the comparison on QE4PE. [The event replay](replication/clocks.py) reconstructs individual timers. The two implementations were prepared by AI agents with a shared research objective.
+4. [Transfers](src/margin.py) move time between documents in one account at a time. The [tests](tests/test_study.py) independently apply the saved transfers, check the minimum, reject malformed certificates and check the clocks. See [the interpretation](docs/interpretation.md).
+5. [Paper source](paper/paper.tex), [abstract](paper/abstract.txt), [version](paper/version.tex) and [BibTeX](paper/citation.bib). Build with `cd paper && tectonic paper.tex`. The PDF byte stream may depend on the TeX installation. Numerical tables are checked separately.
+
+## Data and attribution
+
+Please cite both original studies as well as this analysis. Sarti and colleagues collected [DivEMT, EMNLP 2022](https://aclanthology.org/2022.emnlp-main.532/) and [QE4PE, TACL 2025](https://aclanthology.org/2025.tacl-1.64/). Original inputs remain under their upstream terms. See [DivEMT](https://huggingface.co/datasets/GroNLP/divemt) and [QE4PE](https://huggingface.co/datasets/gsarti/qe4pe). The report and original derived statistics are CC BY 4.0 to the extent of the author’s rights. Code is MIT. [License](LICENSE).
+
+Musa Emin Ozdem directed the research, reviewed the main DivEMT estimates and accepts responsibility for interpretation. OpenAI Codex agents proposed and documented the operational analysis, implemented and ran it, checked sources, prepared the figures and drafted the report. This is an exploratory technical report. No independent human replication or peer review is claimed.
+
+**Replication invitation.** Localization teams can test the comparison on a consented, de-identified workload with separate document and segment clocks. A useful report gives the clock definition, inclusion rule, unit of allocation, aggregate gap and whether it changes sign. Please open an issue with aggregate results or a minimal synthetic example. Keep client text, raw logs and worker identities private.

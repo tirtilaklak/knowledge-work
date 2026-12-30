@@ -1,0 +1,315 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[letterpaper,left=1in,right=1in,top=1.02in,bottom=1in,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,tikz}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=.925]{helvet}
+\usepackage{titlesec,caption}
+\definecolor{orange}{HTML}{E85303}
+\definecolor{link}{HTML}{CA4704}
+\definecolor{peach}{HTML}{FFF3E9}
+\definecolor{navy}{HTML}{193A5E}
+\definecolor{blue}{HTML}{3968B7}
+\definecolor{teal}{HTML}{128377}
+\definecolor{ochre}{HTML}{D48827}
+\definecolor{red}{HTML}{C13D51}
+\definecolor{grid}{HTML}{D4DFE8}
+\definecolor{light}{HTML}{EFF4FA}
+\usepackage[colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,
+pdftitle={Where Did the Review Time Go? Allocating Recorded Translation Time Across Documents},
+pdfauthor={Musa Emin Ozdem},pdfsubject={Allocating Recorded Translation Time Across Documents},
+pdfkeywords={translation, post-editing, time allocation, economic value, DivEMT, QE4PE}]{hyperref}
+\input{version.tex}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus .2pt minus .2pt}
+\setlength{\emergencystretch}{12pt}
+\setlength{\textfloatsep}{11pt}
+\setlength{\intextsep}{10pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{5pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\titleformat{\section}{\sffamily\bfseries\color{orange}\fontsize{12}{14}\selectfont}{\thesection}{.9em}{}
+\titleformat{\subsection}{\sffamily\bfseries\color{orange}\fontsize{10.8}{12.8}\selectfont}{\thesubsection}{.85em}{}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\titlespacing*{\subsection}{0pt}{8pt}{3.5pt}
+\captionsetup{hypcap=false,labelfont={small,sf,bf},font=small,labelsep=space,skip=6pt}
+\renewcommand{\arraystretch}{1.15}
+\newcommand{\topic}[1]{\textsf{\textbf{#1.}}\enspace}
+\newcommand{\lab}[1]{\textsf{\textbf{#1}}}
+\newcommand{\chartfont}{\sffamily\fontsize{8}{9}\selectfont}
+\newcommand{\chartfontb}{\chartfont\bfseries}
+\newcommand{\tinyb}{\sffamily\fontsize{7}{8}\selectfont\bfseries}
+\newcommand{\rep}[2]{\href{https://github.com/tirtilaklak/knowledge-work/blob/v1.0.0/#1}{#2}}
+\newcommand{\ra}[1]{\renewcommand{\arraystretch}{#1}}
+\newcommand{\footlink}[2]{\href{#1}{\textcolor{link}{\textsf{#2}}}}
+\newcommand{\pstart}{\par\clearpage}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\vspace*{-27pt}
+{\sffamily\bfseries\large\textcolor{navy}{Science\textcolor{orange}{To}Startup}\hfill
+\small\textcolor{navy}{Knowledge Work\enspace\textcolor{orange}{/}\enspace Technical Report 1.0}}\par
+\vspace{.5pt}\hrule height 1.3pt
+\vspace{11pt}
+{\centering\sffamily\bfseries\fontsize{17.4}{20.8}\selectfont
+Where Did the Review Time Go?\\[-.6pt]
+\fontsize{14.6}{18}\selectfont Allocating Recorded Translation Time Across Documents\par}
+\vspace{10pt}\hrule height .65pt
+\vspace{8pt}
+{\centering\sffamily\bfseries\fontsize{11.4}{14}\selectfont
+\href{https://orcid.org/0009-0002-9130-9101}{\textcolor{black}{Musa Emin Ozdem}}\\[4pt]
+\fontsize{9.2}{12}\selectfont ScienceToStartup\quad\textperiodcentered\quad 29 December 2026\par}
+\vspace{7pt}
+\noindent\makebox[\linewidth][c]{\begin{tikzpicture}
+\node[fill=peach,rounded corners=6pt,inner xsep=22pt,inner ysep=11pt]{
+\begin{minipage}{\dimexpr\textwidth-42pt\relax}
+{\centering\sffamily\bfseries\large Abstract\par}
+\vspace{6pt}\input{abstract.txt}\par
+\vspace{8pt}{\footnotesize\sffamily\bfseries
+\footlink{https://doi.org/\reportdoi}{\reportdoi}\hfill
+\footlink{https://github.com/tirtilaklak/knowledge-work}{Code}\qquad
+\footlink{https://huggingface.co/datasets/muse26/translation-review-time}{Time records}\qquad
+\footlink{https://sciencetostartup.com/research/economically-valuable-knowledge-work/}{Research page}}
+\end{minipage}};
+\end{tikzpicture}}
+
+\section{The file with no edits}
+Four sentences remain in Dutch document 41 after the study exclusions. They account for 115 English source words. In all four the submitted text matched the machine draft. The timer recorded 230 seconds. A manager who divides the team's hours in proportion to the number of edits would assign this file zero seconds. A manager who uses source words would assign it 265.
+
+The first manager could still do a better job across the batch. That is what happened here. In the Dutch Google Translate batch of DivEMT, moving 21.81 percent of the time would repair the edit allocation. With source words, the figure was 27.27 percent. Picking the most striking file would have pointed us to the opposite answer.
+
+\begin{center}
+\begin{tikzpicture}[x=.033cm,y=.55cm]
+\foreach \v/\title/\clr/\k in {230/Recorded/teal/2,265/Source words/blue/1,0/Edits/orange/0}{
+\node[anchor=east,font=\chartfontb] at (-6,\k){\title};
+\fill[\clr] (0,\k-.24) rectangle (\v,\k+.24);
+\node[anchor=west,font=\chartfontb] at (\v+3,\k){\v\ s};}
+\draw[navy](0,-.36)--(0,2.36);
+\end{tikzpicture}\\[-1pt]
+{\small\textsf{\textbf{Figure 1}}\quad Dutch document 41, PE1. Seconds rounded. \rep{results/documents.csv}{Source rows}.}
+\end{center}
+
+\topic{What a manager can check}
+Keep the total on the timesheet. Ask how far the individual entries would move if the manager had retained only the word counts, the changes or both. Then check which clock produced the timesheet. A switch between two clocks in one public release changed which rule came closer.
+
+\vfill
+{\small\textsf{ScienceToStartup\quad STS-KW-2026-01\quad Version 1.0\hfill Technical report, December 2026}}
+\pstart
+\section{One total, several ways to divide it}
+
+A localization manager might know how much time a team recorded across a group of jobs and still need to assign that time to individual files. A poor allocation can make an ordinary file look expensive and hide a difficult one. This report asks how well a simple rule recovers the recorded split. It requires document logs for evaluation and gives each rule the same recorded batch total.
+
+\subsection{What counts as a discrepancy}
+
+Let $y_{ai}$ be the recorded seconds for document $i$ in account $a$, $T_a=\sum_i y_{ai}$, and $T=\sum_a T_a$. For a nonnegative weight $w$, assign
+\[
+ x_{ai}(w)=T_a\,\frac{w_{ai}}{\sum_j w_{aj}},
+ \qquad D(x,y)=\frac{1}{2T}\sum_{a,i}\lvert x_{ai}-y_{ai}\rvert .
+\]
+Use equal shares if a denominator is zero. Each account balances separately. As a result, the surplus on some documents exactly covers the shortfall on the rest. Adding just the surpluses gives the same answer as halving the absolute differences. This is total variation distance on normalized shares. It measures the smallest fraction of time that would have to move to recover the recorded split.
+
+\topic{A worked example}
+Suppose two files took 20 and 40 minutes. Dividing the hour equally overstates the first file by ten minutes and understates the second by ten. Moving ten minutes fixes both. The discrepancy is $10/60$, or 16.67 percent. Nobody saves ten minutes by correcting the ledger.
+
+\subsection{The comparison}
+
+Use source word counts for $W$ and final edit counts for $E$. Report the signed difference $100[D(E,y)-D(W,y)]$ in percentage points. A negative value favors edits. A blend assigns $(1-p)W+pE$ after each rule is normalized. It does not add a raw word and a raw edit together. We also check equal shares and source characters.
+
+We set five percentage points, three minutes per recorded hour, as a practical illustration before computing the main comparison. No employer supplied that threshold. A smaller difference may matter to a particular team. The \rep{PROTOCOL.md}{initial plan} and the \rep{replication/EXTERNAL-PLAN.md}{second dataset plan} are dated local records on existing data. Neither was preregistered. We developed the transfer bound on page 5 after seeing the results.
+
+\subsection{What earlier work establishes}
+
+\href{https://aclanthology.org/2020.eamt-1.38.pdf#page=6}{Kirchner} measured time on unchanged segments. \href{https://arxiv.org/pdf/2312.12660#page=23}{Terribile} compared edit distance with translation speed. \href{https://aclanthology.org/2022.emnlp-main.532.pdf#page=16}{Sarti and colleagues} already compared edit measures against productivity at sentence and document level in DivEMT. Correlation can remain high when a rule allocates too much time to the largest jobs. Here we ask how far a fixed ledger has to move and how much clock disagreement would erase a preference between rules.
+
+\href{https://doi.org/10.1080/0907676X.2023.2292572}{Sakamoto and Bawa Mason} distinguish what providers charge clients from what they pay translators. Neither set of payments appears here. A count of edits in a finished draft also misses operations that an editor later reversed.
+
+\pstart
+\section{Two records of professional work}
+
+\subsection{DivEMT}
+
+\href{https://aclanthology.org/2022.emnlp-main.532/}{Sarti, Bisazza, Guerberof-Arenas and Toral (2022)} recorded 18 professional translators working from English into Arabic, Dutch, Italian, Turkish, Ukrainian and Vietnamese. The \href{https://huggingface.co/datasets/GroNLP/divemt/tree/9abd1d1cea118ad7a9946e7f1f5a1a29c2a01762}{release} has one assignment per source sentence, target language and mode. The three modes were translation from scratch and post-editing output from Google Translate (PE1) or mBART-50 (PE2).
+
+We checked the full grid of $430\times6\times3=7{,}740$ assignments. Following the \href{https://github.com/gsarti/divemt/blob/934c4106001adeaa982a882d063f33ce0a398217/notebooks/analysis.ipynb}{analysis notebook}, we excluded a source sentence everywhere if any recorded event time reached 45 minutes. The 17 exclusions include document 13, sentence 2, absent from the 16 identifiers printed in Appendix D. Using the separate editing timer would retain document 41, sentence 2. Its flagged observation was in the translation-from-scratch condition. The retained Dutch post-edit shown on page 1 uses only the remaining four sentences.
+
+We then kept only post-editing, yielding $413\times6\times2=4{,}956$ observations. Each language and system defines an account. The 107 original document IDs give 1,284 assignments across 12 accounts, including 13 document IDs with some sentences excluded. We sum event milliseconds and the released word edit count within each assignment.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+\lab{Retained records} & \lab{Count} & \lab{Seconds} & \lab{Share of time}\\
+\midrule
+Identical draft and submission, sentences & 471 & 13,120.091 & 2.77\%\\
+Zero recorded word edits, sentences & 546 & 17,865.798 & 3.77\%\\
+Zero recorded word edits, documents & 14 & 906.061 & 0.19\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+\textsf{\small\textbf{Table 1}}\quad These groups overlap. A changed string can have zero counted word edits. A document can have edits even when some sentences have none. Only the last row gives a lower bound for the edit allocation at document level.
+
+\subsection{QE4PE}
+
+\href{https://aclanthology.org/2025.tacl-1.64/}{Sarti, Zouhar, Chrupa\l a, Guerberof-Arenas, Nissim and Bisazza (2025)} studied error highlighting during post-editing. The \href{https://huggingface.co/datasets/gsarti/qe4pe/tree/200f47f53685fd2e7bcb53c9a6f6a313bb383fbe/task/main}{main-task file} contains 8,100 segment assignments across 25 editor slots. We used the 24 slots with some quality assessments, including their unassessed work. Dutch and Italian each have three slots in each of four conditions. Each slot is a separate account. We do not score quality.
+
+We dropped document 28 because of earlier exposure and all of documents 13, 17, 18 and 51 because of flagged truncations. This whole-document exclusion is more conservative than omitting just the affected sentences. Each account retains 46 documents and 288 segments. We kept two zero document timers and used each repeated document duration once.
+
+We count case-sensitive word insertions, deletions and substitutions at unit cost after splitting on whitespace. We add distances across segments. The common-count check applies the same procedure to DivEMT. The two datasets still differ in people, editorial assistance and account definition.
+
+\pstart
+\section{Which rule comes closer?}
+
+The edit rule improved the pooled DivEMT allocation by 2.62 percentage points. Source words did better on the QE4PE document clock by 0.60 points. Neither cleared the five-point convention. The smaller pooled discrepancy of the fixed half-and-half rule held in both datasets. Individual accounts varied.
+
+\begin{center}
+\begin{tikzpicture}[x=.32cm,y=.52cm]
+\foreach \x in {0,5,10,15,20,25,30}{
+\draw[grid] (\x,-.5)--(\x,7.5);
+\node[anchor=north,font=\chartfont] at (\x,-.55){\x\%};}
+\foreach \v/\title/\clr/\k in {23.91/Words/blue/7,21.30/Edits/orange/6,20.57/Blend/teal/5,17.56/Words/blue/3,18.16/Edits/orange/2,15.64/Blend/teal/1}{
+\node[anchor=east,font=\chartfont] at (-.4,\k){\title};
+\fill[\clr] (0,\k-.26) rectangle (\v,\k+.26);
+\node[anchor=west,font=\chartfontb] at (\v+.16,\k){\v\%};}
+\node[anchor=east,font=\chartfontb] at (-4,6){DivEMT};
+\node[anchor=east,font=\chartfontb] at (-4,2){QE4PE};
+\end{tikzpicture}
+
+{\small\textsf{\textbf{Figure 2}}\quad Share of each workload that must move. Lower means closer to the logs.}
+\end{center}
+
+\topic{Across accounts}
+Edits came closer in 11 of 12 DivEMT accounts. Vietnamese PE2 was the exception. Only Dutch PE1 crossed five points. In QE4PE, edits came closer in 8 of 24 accounts. Three favored words and three favored edits by at least five points each. The aggregate weights accounts by recorded time.
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+\lab{Sensitivity} & \lab{Words} & \lab{Edits} & \lab{Blend} & \lab{Gap, pp}\\
+\midrule
+DivEMT, common edit count & 23.91 & 21.24 & 20.79 & $-2.67$\\
+Printed exclusion list & 24.14 & 21.56 & 20.83 & $-2.59$\\
+Complete documents only & 23.36 & 20.85 & 20.13 & $-2.51$\\
+Separate account per editor and system & 20.59 & 19.26 & 18.37 & $-1.33$\\
+QE4PE, supplied edit count & 17.56 & 18.15 & 15.64 & $+0.59$\\
+Remove ten challenge documents & 17.56 & 18.48 & 15.85 & $+0.92$\\
+Unfiltered document clock & 22.12 & 23.50 & 20.88 & $+1.38$\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small\textsf{\textbf{Table 2}}\quad Percent of time. Compute gaps before rounding. Each variation changes only its stated feature relative to the corresponding primary specification.}
+
+\topic{Does one file decide it?}
+Dropping one source document at a time left the signed DivEMT gap between $-2.81$ and $-2.40$ points and the QE4PE gap between $+0.30$ and $+1.00$. The latter remained positive when we removed one editor at a time. These are finite sensitivity checks. Multiple people worked on the same documents.
+
+\topic{Choosing the blend}
+We fit one edit share on odd document IDs and tested on even IDs, then reversed roles. We searched in steps of 0.05 and favored words on ties. The fitted edit shares ranged from 0.65 to 0.70 in DivEMT and 0.45 to 0.50 in QE4PE. Each test fold uses its own total. The same people appear on both sides. This exercise cannot establish a rate for a new workforce.
+
+\pstart
+\section{How far is the ranking from a tie?}
+
+The difference between two allocations has a useful interpretation. Suppose the accounts must balance to their recorded totals but the split within each account is open to challenge. How little time could a skeptical reader reassign to erase the preference?
+
+\subsection{A lower bound and a way to reach it}
+
+Write $d(u,v)=\sum_{a,i}|u_{ai}-v_{ai}|/2$ in seconds and let $g(y)=d(E,y)-d(W,y)$. Consider any nonnegative ledger $z$ preserving the total for each account. The predictions stay fixed. The reverse triangle inequality gives
+\[
+ |g(y)-g(z)| \leq |d(E,y)-d(E,z)|+|d(W,y)-d(W,z)|
+                    \leq 2\,d(y,z).
+\]
+A tie therefore needs at least $|g(y)|/2$ seconds of reassignment. This bound is a direct consequence of the metric. Whether a feasible ledger attains it depends on the data.
+
+Call the currently closer prediction $N$ and the other $F$. In a single account, find a file with $F_i<y_i\leq N_i$ and another with $N_j\leq y_j<F_j$. Transfer up to $\min(y_i-F_i,F_j-y_j)$ from the first to the second. Each second transferred increases $d(N,y)$ by one second and reduces $d(F,y)$ by one. Stop at the tie or a boundary. Continue with the remaining files inside each account. If these transfers reach the bound, they prove optimality. If they run out, this construction alone does not identify the minimum.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+\lab{Clock} & \lab{Time recorded, s} & \lab{Minimum moved, s} & \lab{Share}\\
+\midrule
+DivEMT events & 474,372.543 & 6,203.770 & 1.308\%\\
+QE4PE documents & 485,098 & 1,463.308 & 0.302\%\\
+QE4PE segments & 553,588 & 5,193.264 & 0.938\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small\textsf{\textbf{Table 3}}\quad In all three cases the within-account transfers attain the bound. The \rep{results/margin.json}{transfer list} gives exact fractions of a second. The totals in this table are rounded.}
+
+\subsection{How to use this number}
+
+In the QE4PE document comparison, about 24 minutes and 23 seconds moved among more than 134 recorded hours can erase the advantage of words. That requires moving the right minutes in the right direction. A much larger change elsewhere could leave the ranking alone.
+
+This calculation allows any nonnegative fractional allocation within the account. It ignores constraints on particular sessions, historical order and permissible logging errors. It establishes a worst-case margin under those assumptions. It cannot tell us whether any time was recorded incorrectly.
+
+The next check replaces this constructed example with two clocks already supplied by the researchers. Keeping each account's document total and rescaling its segment shares to that total moves 12.81 percent of the recorded document time. The word discrepancy is 22.88 percent and the edit discrepancy to 21.04 percent for the segment shares. Edits now come closer even with every account total held fixed.
+
+\pstart
+\section{The two clocks on the same file}
+
+The QE4PE \href{https://github.com/gsarti/qe4pe/blob/634cee5c837396d74dcad08bd1251dd217f4720f/qe4pe/commands/process_task_data.py\#L257-L335}{processing code} builds intervals between consecutive events, retaining gaps of at most 300 seconds. One clock follows events in the document. The other first selects events belonging to the same segment. An editor can move to a second sentence and come back. The first segment's clock can span work on the second. Two nearby events in different sentences may also leave a document interval that no segment covers.
+
+\begin{center}
+\begin{tikzpicture}[x=.004cm,y=.7cm]
+\foreach \v/\title/\labv/\clr/\k in {837.232/Document/837.232/blue/2,2492.187/Sum of segments/2492.187/orange/1,825.891/Union of segments/825.891/teal/0}{
+\node[anchor=east,font=\chartfontb] at (-35,\k){\title};
+\fill[\clr] (0,\k-.25) rectangle (\v,\k+.25);
+\node[anchor=west,font=\chartfontb] at (\v+20,\k){\labv};}
+\draw[navy](0,-.4)--(0,2.4);
+\end{tikzpicture}
+
+{\small\textsf{\textbf{Figure 3}}\quad Italian supervised condition, slot 1, document 25. Seconds from the \rep{replication/tables/qe_clock_replay.csv}{event replay}, before whole-second conversion. Segment intervals can overlap.}
+\end{center}
+
+\topic{The arithmetic on this file}
+The sum includes 1,666.296 seconds of overlapping coverage. Merging intervals within the file leaves 825.891 seconds, 11.341 short of the document clock. The released integer fields give 837 seconds for the document and 2,487 for the eight segments combined. The clock truncates each duration to whole seconds. Adding them differs from truncating the sum.
+
+\topic{Across the workload}
+We reconstructed the published timers from 24 event logs. All 1,104 retained document timers, their unfiltered counterparts and 6,912 segment timers matched. The processing resets the event history for a document on a new start. Including the 46 earlier starts across 42 assignments kept the gap positive at 0.52 points.
+
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+\lab{QE4PE} & \lab{Words} & \lab{Edits} & \lab{Blend} & \lab{Gap, pp}\\
+\midrule
+Document clock &17.56&18.16&15.64&$+0.60$\\
+Sum of segment times &22.33&20.45&19.72&$-1.88$\\
+Merged segment intervals &19.43&18.15&16.86&$-1.28$\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small\textsf{\textbf{Table 4}}\quad Percent of recorded time, using each clock's own account totals. Merging avoids multiple counting. Gaps in coverage remain.}
+
+\topic{What changes the answer}
+In 674 assignments, segment intervals overlapped. In 1,102, some document time lay outside every segment interval. Merging the intervals still favored edits. Overlap by itself cannot explain the reversal. Neither clock establishes how long someone was actively working.
+
+\pstart
+\section{A decision for the person closing the books}
+
+Before changing the way a team assigns time to files, ask for the record behind one number. Was it captured once for the document? Was it copied to every sentence? Did someone add sentence intervals that overlap? Switching to segment clocks changed the comparison in this study. The second question can be answered by inspecting the schema before summing anything.
+
+\topic{Keep the checks separate}
+Check the total against a source independent of the split. Then compare the split with a small set of files that have document-level records. Include files with no changes and files the editor reopened. Record the definition of an interval and the treatment of pauses. A proxy that works for one clock may fail for another.
+
+\topic{What the results support}
+On these workloads, the half-and-half rule produced the smallest pooled discrepancy of five fixed alternatives on both primary clocks. It still moved about one sixth of the QE4PE time and one fifth of the DivEMT time. It did not win every account. A team can use it as a low-cost comparison when assessing its own method. These results do not set compensation or establish the value of replacing a translator, adding an AI assistant or removing a review.
+
+\topic{Where this comparison ends}
+These are two existing experiments with different texts, languages, assignments and tools. We did not observe payroll, downstream errors, customer disputes, deadline losses or the price of time logging. A timer can include interruptions and miss off-screen work. Time per file says little about the merits of a particular edit. There is no estimate of economic savings, error prevalence in other workplaces or the causal effect of inherited advice.
+
+\subsection{Reproduction and credit}
+
+The \rep{README.md}{repository} gives commands for a clean reproduction. The \rep{replication/sources.csv}{source register} pins 26 files by SHA-256. One calculation uses half the absolute differences. A separately written implementation uses exact excess allocations. The \rep{src/margin.py}{sensitivity calculation} uses rational arithmetic. The public tables contain derived measurements. See the original releases for the text and individual events.
+
+\topic{Sources}
+Please cite the two original studies with this report. The linked releases and processing code document the clocks and exclusions. The \rep{docs/sources.md}{source notes} describe related work and differing definitions of effort.
+
+{\small
+G. Sarti, A. Bisazza, A. Guerberof-Arenas and A. Toral (2022).
+\href{https://aclanthology.org/2022.emnlp-main.532/}{DivEMT: Neural Machine Translation Post-Editing Effort Across Typologically Diverse Languages}. EMNLP, 7795--7816.
+
+G. Sarti, V. Zouhar, G. Chrupa\l a, A. Guerberof-Arenas, M. Nissim and A. Bisazza (2025).
+\href{https://aclanthology.org/2025.tacl-1.64/}{QE4PE: Word-level Quality Estimation for Human Post-Editing}. Transactions of the Association for Computational Linguistics.
+}
+
+\topic{Contributions}
+Musa Emin Ozdem directed the research, reviewed the main DivEMT estimates and takes responsibility for the interpretation. OpenAI Codex agents proposed and documented the operational analysis, wrote and executed the code, checked source records, reconstructed the clocks, prepared figures and drafted the text. These automated checks do not constitute independent human verification. The original research teams collected the data. This technical report has not undergone peer review.
+
+\vfill
+{\small \textsf{Musa Emin Ozdem\quad CC BY 4.0}\hfill\reportlink}
+\end{document}

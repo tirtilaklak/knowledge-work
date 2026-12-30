@@ -1,0 +1,68 @@
+cff-version: 1.2.0
+message: "Cite this report and credit the original DivEMT and QE4PE releases separately."
+title: "Where Did the Review Time Go? Allocating Recorded Translation Time Across Documents"
+type: software
+version: "1.0.0"
+date-released: 2026-12-29
+authors:
+  - family-names: Ozdem
+    given-names: Musa Emin
+    affiliation: ScienceToStartup
+    orcid: "https://orcid.org/0009-0002-9130-9101"
+repository-code: "https://github.com/tirtilaklak/knowledge-work"
+url: "https://sciencetostartup.com/research/economically-valuable-knowledge-work/"
+license: MIT
+keywords:
+  - economically valuable knowledge work
+  - post-editing
+  - time allocation
+  - translation
+  - DivEMT
+  - QE4PE
+preferred-citation:
+  type: report
+  title: "Where Did the Review Time Go? Allocating Recorded Translation Time Across Documents"
+  authors:
+    - family-names: Ozdem
+      given-names: Musa Emin
+      affiliation: ScienceToStartup
+      orcid: "https://orcid.org/0009-0002-9130-9101"
+  institution:
+    name: ScienceToStartup
+  year: 2026
+  version: "1.0"
+  doi: "10.5281/zenodo.25777078"
+  url: "https://sciencetostartup.com/research/economically-valuable-knowledge-work/"
+references:
+  - type: data
+    title: "DivEMT"
+    authors:
+      - family-names: Sarti
+        given-names: Gabriele
+      - family-names: Bisazza
+        given-names: Arianna
+      - family-names: Guerberof-Arenas
+        given-names: Ana
+      - family-names: Toral
+        given-names: Antonio
+    year: 2022
+    version: "9abd1d1cea118ad7a9946e7f1f5a1a29c2a01762"
+    url: "https://huggingface.co/datasets/GroNLP/divemt/tree/9abd1d1cea118ad7a9946e7f1f5a1a29c2a01762"
+  - type: data
+    title: "QE4PE"
+    authors:
+      - family-names: Sarti
+        given-names: Gabriele
+      - family-names: Zouhar
+        given-names: Vilém
+      - family-names: Chrupała
+        given-names: Grzegorz
+      - family-names: Guerberof-Arenas
+        given-names: Ana
+      - family-names: Nissim
+        given-names: Malvina
+      - family-names: Bisazza
+        given-names: Arianna
+    year: 2025
+    version: "200f47f53685fd2e7bcb53c9a6f6a313bb383fbe"
+    url: "https://huggingface.co/datasets/gsarti/qe4pe/tree/200f47f53685fd2e7bcb53c9a6f6a313bb383fbe"

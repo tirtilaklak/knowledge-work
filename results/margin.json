@@ -1,0 +1,1360 @@
+{
+  "DivEMT": {
+    "capacity_seconds": 15709.383434144676,
+    "gap_pp": -2.615568626730016,
+    "lower_pct": 1.307784313365008,
+    "lower_seconds": 6203.769704264677,
+    "remaining_gap_seconds": 0.0,
+    "seconds": 474372.543,
+    "tied": true,
+    "transfers": [
+      {
+        "account": "ara-pe1",
+        "destination": "104",
+        "seconds": "69142671/879200",
+        "source": "102"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "104",
+        "seconds": "2372009/39250",
+        "source": "101"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "104",
+        "seconds": "243537577/4396000",
+        "source": "93"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "100",
+        "seconds": "6036209/175840",
+        "source": "93"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "99",
+        "seconds": "20591009/175840",
+        "source": "93"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "99",
+        "seconds": "203852697/2198000",
+        "source": "74"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "99",
+        "seconds": "5851887/78500",
+        "source": "65"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "94",
+        "seconds": "4299609/27475",
+        "source": "65"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "94",
+        "seconds": "15153783/2198000",
+        "source": "62"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "92",
+        "seconds": "73110963/549500",
+        "source": "62"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "84",
+        "seconds": "43581899/4396000",
+        "source": "62"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "84",
+        "seconds": "171396041/2198000",
+        "source": "52"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "82",
+        "seconds": "37509033/4396000",
+        "source": "52"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "82",
+        "seconds": "24521189/314000",
+        "source": "38"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "82",
+        "seconds": "40622377/4396000",
+        "source": "28"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "82",
+        "seconds": "139979029/4396000",
+        "source": "22"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "80",
+        "seconds": "134549217/1099000",
+        "source": "22"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "79",
+        "seconds": "167645161/4396000",
+        "source": "22"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "75",
+        "seconds": "700509741/4396000",
+        "source": "22"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "75",
+        "seconds": "138656621/4396000",
+        "source": "8"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "75",
+        "seconds": "38722311/628000",
+        "source": "6"
+      },
+      {
+        "account": "ara-pe1",
+        "destination": "73",
+        "seconds": "265501571/4396000",
+        "source": "6"
+      },
+      {
+        "account": "ara-pe2",
+        "destination": "102",
+        "seconds": "11033849/251200",
+        "source": "107"
+      },
+      {
+        "account": "ara-pe2",
+        "destination": "102",
+        "seconds": "114586749/8792000",
+        "source": "98"
+      },
+      {
+        "account": "ara-pe2",
+        "destination": "102",
+        "seconds": "89270679/1256000",
+        "source": "81"
+      },
+      {
+        "account": "ara-pe2",
+        "destination": "102",
+        "seconds": "26256577/1099000",
+        "source": "63"
+      },
+      {
+        "account": "ara-pe2",
+        "destination": "102",
+        "seconds": "8351439/549500",
+        "source": "57"
+      },
+      {
+        "account": "ara-pe2",
+        "destination": "102",
+        "seconds": "4564163/137375",
+        "source": "52"
+      },
+      {
+        "account": "ara-pe2",
+        "destination": "96",
+        "seconds": "8785449/1758400",
+        "source": "52"
+      },
+      {
+        "account": "ara-pe2",
+        "destination": "91",
+        "seconds": "349998907/4396000",
+        "source": "52"
+      },
+      {
+        "account": "ara-pe2",
+        "destination": "91",
+        "seconds": "753044491/8792000",
+        "source": "4"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "106",
+        "seconds": "20388311/314000",
+        "source": "103"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "106",
+        "seconds": "40855651/628000",
+        "source": "100"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "106",
+        "seconds": "600161/62800",
+        "source": "94"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "106",
+        "seconds": "3863237/628000",
+        "source": "93"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "101",
+        "seconds": "2985497/314000",
+        "source": "93"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "101",
+        "seconds": "46309413/314000",
+        "source": "81"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "99",
+        "seconds": "56786607/628000",
+        "source": "81"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "99",
+        "seconds": "4475237/78500",
+        "source": "77"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "91",
+        "seconds": "31190493/125600",
+        "source": "77"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "88",
+        "seconds": "18927697/628000",
+        "source": "77"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "88",
+        "seconds": "72056049/628000",
+        "source": "75"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "79",
+        "seconds": "2515653/78500",
+        "source": "75"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "79",
+        "seconds": "826999/12560",
+        "source": "74"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "79",
+        "seconds": "45647639/628000",
+        "source": "72"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "78",
+        "seconds": "2241973/15700",
+        "source": "72"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "76",
+        "seconds": "14167221/314000",
+        "source": "72"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "76",
+        "seconds": "61479611/628000",
+        "source": "47"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "73",
+        "seconds": "6564451/39250",
+        "source": "47"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "71",
+        "seconds": "863129/125600",
+        "source": "47"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "71",
+        "seconds": "52861687/314000",
+        "source": "39"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "69",
+        "seconds": "23588331/628000",
+        "source": "39"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "69",
+        "seconds": "20296119/628000",
+        "source": "19"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "69",
+        "seconds": "3087377/39250",
+        "source": "5"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "69",
+        "seconds": "1331163/628000",
+        "source": "3"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "68",
+        "seconds": "51951899/628000",
+        "source": "3"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "68",
+        "seconds": "7695013/62800",
+        "source": "1"
+      },
+      {
+        "account": "ita-pe1",
+        "destination": "65",
+        "seconds": "41970913/628000",
+        "source": "1"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "89",
+        "seconds": "8224207/157000",
+        "source": "101"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "89",
+        "seconds": "38537419/1099000",
+        "source": "100"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "87",
+        "seconds": "1911221/27475",
+        "source": "100"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "85",
+        "seconds": "15010067/549500",
+        "source": "100"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "82",
+        "seconds": "62233553/549500",
+        "source": "100"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "82",
+        "seconds": "11707971/1099000",
+        "source": "99"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "80",
+        "seconds": "7320473/157000",
+        "source": "99"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "80",
+        "seconds": "95006253/1099000",
+        "source": "96"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "80",
+        "seconds": "20732479/1099000",
+        "source": "74"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "78",
+        "seconds": "34448593/549500",
+        "source": "74"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "72",
+        "seconds": "35123407/274750",
+        "source": "74"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "72",
+        "seconds": "6325603/137375",
+        "source": "69"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "71",
+        "seconds": "1432502/137375",
+        "source": "69"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "66",
+        "seconds": "79914637/549500",
+        "source": "69"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "66",
+        "seconds": "2590009/27475",
+        "source": "65"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "66",
+        "seconds": "19570473/549500",
+        "source": "61"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "62",
+        "seconds": "8038342/137375",
+        "source": "61"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "56",
+        "seconds": "5419677/219800",
+        "source": "61"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "56",
+        "seconds": "111833499/1099000",
+        "source": "54"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "53",
+        "seconds": "41468123/1099000",
+        "source": "54"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "53",
+        "seconds": "8627959/549500",
+        "source": "52"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "53",
+        "seconds": "71403621/1099000",
+        "source": "43"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "50",
+        "seconds": "5779007/1099000",
+        "source": "43"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "50",
+        "seconds": "64872329/1099000",
+        "source": "25"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "44",
+        "seconds": "88686961/1099000",
+        "source": "25"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "44",
+        "seconds": "13156159/157000",
+        "source": "19"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "44",
+        "seconds": "34044281/1099000",
+        "source": "8"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "41",
+        "seconds": "117878221/1099000",
+        "source": "8"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "39",
+        "seconds": "31447149/549500",
+        "source": "8"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "37",
+        "seconds": "66037281/549500",
+        "source": "8"
+      },
+      {
+        "account": "ita-pe2",
+        "destination": "34",
+        "seconds": "2702111/219800",
+        "source": "8"
+      },
+      {
+        "account": "nld-pe1",
+        "destination": "104",
+        "seconds": "420181/2800",
+        "source": "106"
+      },
+      {
+        "account": "nld-pe1",
+        "destination": "97",
+        "seconds": "180447/7000",
+        "source": "106"
+      },
+      {
+        "account": "nld-pe1",
+        "destination": "93",
+        "seconds": "42792/875",
+        "source": "106"
+      },
+      {
+        "account": "nld-pe1",
+        "destination": "93",
+        "seconds": "461693/11200",
+        "source": "102"
+      },
+      {
+        "account": "nld-pe1",
+        "destination": "91",
+        "seconds": "1290291/28000",
+        "source": "102"
+      },
+      {
+        "account": "nld-pe1",
+        "destination": "91",
+        "seconds": "433621/8000",
+        "source": "100"
+      },
+      {
+        "account": "nld-pe1",
+        "destination": "88",
+        "seconds": "230877/7000",
+        "source": "100"
+      },
+      {
+        "account": "nld-pe1",
+        "destination": "88",
+        "seconds": "4338554094978949376114720569510089513/156712089035360859128122100176928000",
+        "source": "98"
+      }
+    ]
+  },
+  "QE4PE": {
+    "capacity_seconds": 15098.01895820383,
+    "gap_pp": 0.6033042452204438,
+    "lower_pct": 0.3016521226102219,
+    "lower_seconds": 1463.308413739734,
+    "remaining_gap_seconds": 0.0,
+    "seconds": 485098.0,
+    "tied": true,
+    "transfers": [
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "50",
+        "seconds": "20154/647",
+        "source": "48"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "49",
+        "seconds": "5051/647",
+        "source": "48"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "49",
+        "seconds": "9707/647",
+        "source": "39"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "47",
+        "seconds": "12112/647",
+        "source": "39"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "47",
+        "seconds": "1913/647",
+        "source": "38"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "47",
+        "seconds": "17844/647",
+        "source": "37"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "46",
+        "seconds": "16667/647",
+        "source": "37"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "46",
+        "seconds": "27316/647",
+        "source": "31"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "45",
+        "seconds": "48204/647",
+        "source": "31"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "45",
+        "seconds": "9994/647",
+        "source": "25"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "45",
+        "seconds": "5396/647",
+        "source": "10"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "45",
+        "seconds": "12045/647",
+        "source": "9"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "45",
+        "seconds": "13621/647",
+        "source": "8"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "42",
+        "seconds": "15336/647",
+        "source": "8"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "35",
+        "seconds": "17090/647",
+        "source": "8"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "35",
+        "seconds": "28220/647",
+        "source": "6"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "35",
+        "seconds": "36365/647",
+        "source": "2"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "24",
+        "seconds": "28982/647",
+        "source": "2"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "24",
+        "seconds": "12152/647",
+        "source": "1"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "23",
+        "seconds": "55409/647",
+        "source": "1"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "22",
+        "seconds": "3430/647",
+        "source": "1"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "50",
+        "seconds": "5659/1345",
+        "source": "48"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "46",
+        "seconds": "70724/1345",
+        "source": "48"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "46",
+        "seconds": "17346/269",
+        "source": "45"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "43",
+        "seconds": "16039/1345",
+        "source": "45"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "42",
+        "seconds": "97122/1345",
+        "source": "45"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "33",
+        "seconds": "246319/1345",
+        "source": "45"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "21",
+        "seconds": "53747/1345",
+        "source": "45"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "21",
+        "seconds": "185037/1345",
+        "source": "41"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "21",
+        "seconds": "78494/1345",
+        "source": "40"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "21",
+        "seconds": "28758/1345",
+        "source": "38"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "16",
+        "seconds": "167/269",
+        "source": "38"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "16",
+        "seconds": "9994/1345",
+        "source": "36"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "16",
+        "seconds": "60349/1345",
+        "source": "31"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "7",
+        "seconds": "17188/1345",
+        "source": "31"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "50",
+        "seconds": "7108/125",
+        "source": "47"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "50",
+        "seconds": "3095540938148545908634152290201365908987946272174990916033777/38070679975402694981635955812165112184269669744506208982000",
+        "source": "45"
+      }
+    ]
+  },
+  "matched_account_clock_distance_pct": 12.810751919392269,
+  "segment_shares_fixed_document_totals_pct": {
+    "source_words": 22.881885824064454,
+    "word_edits": 21.042889547328123
+  },
+  "segments": {
+    "capacity_seconds": 14540.604647189475,
+    "gap_pp": -1.8762198479940015,
+    "lower_pct": 0.9381099239970008,
+    "lower_seconds": 5193.263966056516,
+    "remaining_gap_seconds": 0.0,
+    "seconds": 553588.0,
+    "tied": true,
+    "transfers": [
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "44",
+        "seconds": "19805/5853",
+        "source": "49"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "39",
+        "seconds": "20621/5853",
+        "source": "49"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "39",
+        "seconds": "185827/5853",
+        "source": "47"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "39",
+        "seconds": "29930/5853",
+        "source": "46"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "39",
+        "seconds": "43596/1951",
+        "source": "45"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "39",
+        "seconds": "244732/5853",
+        "source": "42"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "39",
+        "seconds": "67220/5853",
+        "source": "35"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "37",
+        "seconds": "92540/1951",
+        "source": "35"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "37",
+        "seconds": "63289/5853",
+        "source": "33"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "37",
+        "seconds": "159793/5853",
+        "source": "24"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "31",
+        "seconds": "194398/1951",
+        "source": "24"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "31",
+        "seconds": "86120/5853",
+        "source": "23"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "10",
+        "seconds": "148982/5853",
+        "source": "23"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "10",
+        "seconds": "100273/5853",
+        "source": "22"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "8",
+        "seconds": "131128/5853",
+        "source": "22"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "6",
+        "seconds": "50900/5853",
+        "source": "22"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "6",
+        "seconds": "131616/1951",
+        "source": "11"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "2",
+        "seconds": "155339/1951",
+        "source": "11"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "1",
+        "seconds": "8829/1951",
+        "source": "11"
+      },
+      {
+        "account": "ita_no_highlight_t1",
+        "destination": "1",
+        "seconds": "92572/1951",
+        "source": "5"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "45",
+        "seconds": "572452/5853",
+        "source": "50"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "45",
+        "seconds": "624835/5853",
+        "source": "23"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "45",
+        "seconds": "128677/5853",
+        "source": "22"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "45",
+        "seconds": "24627/1951",
+        "source": "21"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "44",
+        "seconds": "79802/5853",
+        "source": "21"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "41",
+        "seconds": "364786/5853",
+        "source": "21"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "41",
+        "seconds": "126897/1951",
+        "source": "11"
+      },
+      {
+        "account": "ita_no_highlight_t2",
+        "destination": "41",
+        "seconds": "131036/5853",
+        "source": "9"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "47",
+        "seconds": "292874/5853",
+        "source": "50"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "45",
+        "seconds": "594578/5853",
+        "source": "50"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "45",
+        "seconds": "719035/5853",
+        "source": "42"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "45",
+        "seconds": "244195/5853",
+        "source": "37"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "45",
+        "seconds": "457778/5853",
+        "source": "33"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "44",
+        "seconds": "132539/5853",
+        "source": "33"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "41",
+        "seconds": "499136/5853",
+        "source": "33"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "40",
+        "seconds": "80263/5853",
+        "source": "33"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "40",
+        "seconds": "665272/5853",
+        "source": "30"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "38",
+        "seconds": "169135/1951",
+        "source": "30"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "34",
+        "seconds": "577171/5853",
+        "source": "30"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "34",
+        "seconds": "248988/1951",
+        "source": "26"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "25",
+        "seconds": "302006/5853",
+        "source": "26"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "25",
+        "seconds": "109003/5853",
+        "source": "24"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "25",
+        "seconds": "316249/5853",
+        "source": "22"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "25",
+        "seconds": "1335451/5853",
+        "source": "16"
+      },
+      {
+        "account": "ita_no_highlight_t3",
+        "destination": "21",
+        "seconds": "437174/5853",
+        "source": "16"
+      },
+      {
+        "account": "ita_oracle_t1",
+        "destination": "47",
+        "seconds": "630833/5853",
+        "source": "43"
+      },
+      {
+        "account": "ita_oracle_t1",
+        "destination": "31",
+        "seconds": "96752/1951",
+        "source": "43"
+      },
+      {
+        "account": "ita_oracle_t1",
+        "destination": "31",
+        "seconds": "32374/5853",
+        "source": "42"
+      },
+      {
+        "account": "ita_oracle_t1",
+        "destination": "31",
+        "seconds": "1393906/5853",
+        "source": "24"
+      },
+      {
+        "account": "ita_oracle_t1",
+        "destination": "31",
+        "seconds": "349101/1951",
+        "source": "21"
+      },
+      {
+        "account": "ita_oracle_t1",
+        "destination": "31",
+        "seconds": "105787/1951",
+        "source": "5"
+      },
+      {
+        "account": "ita_oracle_t1",
+        "destination": "20",
+        "seconds": "27221/1951",
+        "source": "5"
+      },
+      {
+        "account": "ita_oracle_t2",
+        "destination": "47",
+        "seconds": "29568/1951",
+        "source": "39"
+      },
+      {
+        "account": "ita_oracle_t2",
+        "destination": "45",
+        "seconds": "196442/1951",
+        "source": "39"
+      },
+      {
+        "account": "ita_oracle_t2",
+        "destination": "45",
+        "seconds": "87886/1951",
+        "source": "38"
+      },
+      {
+        "account": "ita_oracle_t2",
+        "destination": "41",
+        "seconds": "23691/1951",
+        "source": "38"
+      },
+      {
+        "account": "ita_oracle_t2",
+        "destination": "41",
+        "seconds": "86890/1951",
+        "source": "30"
+      },
+      {
+        "account": "ita_oracle_t2",
+        "destination": "41",
+        "seconds": "123659/1951",
+        "source": "27"
+      },
+      {
+        "account": "ita_oracle_t2",
+        "destination": "41",
+        "seconds": "265933/1951",
+        "source": "23"
+      },
+      {
+        "account": "ita_oracle_t2",
+        "destination": "41",
+        "seconds": "49520/1951",
+        "source": "20"
+      },
+      {
+        "account": "ita_oracle_t2",
+        "destination": "41",
+        "seconds": "86139/1951",
+        "source": "6"
+      },
+      {
+        "account": "ita_oracle_t3",
+        "destination": "41",
+        "seconds": "313768/1951",
+        "source": "50"
+      },
+      {
+        "account": "ita_oracle_t3",
+        "destination": "41",
+        "seconds": "59090/1951",
+        "source": "47"
+      },
+      {
+        "account": "ita_oracle_t3",
+        "destination": "41",
+        "seconds": "42579/1951",
+        "source": "40"
+      },
+      {
+        "account": "ita_oracle_t3",
+        "destination": "41",
+        "seconds": "220182/1951",
+        "source": "26"
+      },
+      {
+        "account": "ita_oracle_t3",
+        "destination": "41",
+        "seconds": "179035/1951",
+        "source": "14"
+      },
+      {
+        "account": "ita_oracle_t3",
+        "destination": "41",
+        "seconds": "11062/1951",
+        "source": "7"
+      },
+      {
+        "account": "ita_supervised_t1",
+        "destination": "47",
+        "seconds": "54685/5853",
+        "source": "35"
+      },
+      {
+        "account": "ita_supervised_t1",
+        "destination": "47",
+        "seconds": "17288/5853",
+        "source": "32"
+      },
+      {
+        "account": "ita_supervised_t1",
+        "destination": "47",
+        "seconds": "391370/5853",
+        "source": "24"
+      },
+      {
+        "account": "ita_supervised_t1",
+        "destination": "47",
+        "seconds": "249209/5853",
+        "source": "23"
+      },
+      {
+        "account": "ita_supervised_t1",
+        "destination": "45",
+        "seconds": "77077/1951",
+        "source": "23"
+      },
+      {
+        "account": "ita_supervised_t1",
+        "destination": "45",
+        "seconds": "86309/1951",
+        "source": "20"
+      },
+      {
+        "account": "ita_supervised_t1",
+        "destination": "36",
+        "seconds": "414814/5853",
+        "source": "20"
+      },
+      {
+        "account": "ita_supervised_t1",
+        "destination": "34",
+        "seconds": "305467/5853",
+        "source": "20"
+      },
+      {
+        "account": "ita_supervised_t1",
+        "destination": "34",
+        "seconds": "227324/1951",
+        "source": "16"
+      },
+      {
+        "account": "ita_supervised_t1",
+        "destination": "34",
+        "seconds": "54682/5853",
+        "source": "14"
+      },
+      {
+        "account": "ita_supervised_t1",
+        "destination": "8",
+        "seconds": "73817/5853",
+        "source": "14"
+      },
+      {
+        "account": "ita_supervised_t1",
+        "destination": "8",
+        "seconds": "18323/1951",
+        "source": "11"
+      },
+      {
+        "account": "ita_supervised_t1",
+        "destination": "3",
+        "seconds": "362284/1951",
+        "source": "11"
+      },
+      {
+        "account": "ita_supervised_t1",
+        "destination": "3",
+        "seconds": "219547/1951",
+        "source": "10"
+      },
+      {
+        "account": "ita_supervised_t1",
+        "destination": "1",
+        "seconds": "120854/1951",
+        "source": "10"
+      },
+      {
+        "account": "ita_supervised_t2",
+        "destination": "41",
+        "seconds": "404531/5853",
+        "source": "42"
+      },
+      {
+        "account": "ita_supervised_t2",
+        "destination": "41",
+        "seconds": "1314677/5853",
+        "source": "20"
+      },
+      {
+        "account": "ita_supervised_t2",
+        "destination": "41",
+        "seconds": "87860/5853",
+        "source": "15"
+      },
+      {
+        "account": "ita_supervised_t2",
+        "destination": "41",
+        "seconds": "16585458869899695293737146537482641965739500478709719505455997/132245519914556729936209109663310389692726221217758410148000",
+        "source": "14"
+      }
+    ]
+  }
+}
