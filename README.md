@@ -7,6 +7,18 @@
 
 A Dutch draft came back without a single change in the four sentences retained for analysis. The clock showed 230 seconds. Counting edits alone assigns that file no time, yet edits came closer than source words across its batch. This repository lets you check that apparent contradiction and find the smallest shifts that would change the ranking.
 
+## Which rule wins when the clock changes?
+
+[Follow-up analysis and checks](followup/README.md) · [Companion essay](https://musaeminozdem.com/writing/four-sentences-no-changes)
+
+The plan records a same-day freeze. Its timestamp cannot establish which results the analysts had seen.
+
+OpenAI Codex agents prepared the follow-up for Musa Emin Ozdem. It has not had independent human review. The linked paper records the original contributions.
+
+[Eight studies of agent evaluation](https://sciencetostartup.com/research/agent-evaluation/)
+
+[SWE-CI](https://sciencetostartup.com/research/when-the-pass-count-holds/) · [SREGym](https://sciencetostartup.com/research/sre-incident-diagnosis/) · [RSIBench](https://sciencetostartup.com/research/recursive-self-improvement/) · [Ramsey checkpoints](https://sciencetostartup.com/research/scientific-discovery/) · [WebArena-Pro](https://sciencetostartup.com/research/computer-use/) · [DuplexWorld-Omni](https://sciencetostartup.com/research/multimodal-agents/) · [DivEMT and QE4PE](https://sciencetostartup.com/research/economically-valuable-knowledge-work/) · [MMLU-Pro debate](https://sciencetostartup.com/research/multi-agent-calibration/)
+
 ## The decision
 
 Suppose you have an accurate total for a batch of work. Can you recover the split among documents from their lengths or from how much they changed? Give each rule the same recorded total. For each document compare the time assigned and the time logged. Sum just the excesses. Divide by the batch total. Pool across batches in proportion to recorded time.
@@ -52,8 +64,10 @@ A checksum mismatch stops the replay. Verify the revision and any access error b
 
 ## Data and attribution
 
-Please cite both original studies as well as this analysis. Sarti and colleagues collected [DivEMT, EMNLP 2022](https://aclanthology.org/2022.emnlp-main.532/) and [QE4PE, TACL 2025](https://aclanthology.org/2025.tacl-1.64/). Original inputs remain under their upstream terms. See [DivEMT](https://huggingface.co/datasets/GroNLP/divemt) and [QE4PE](https://huggingface.co/datasets/gsarti/qe4pe). The report and original derived statistics are CC BY 4.0 to the extent of the author’s rights. Code is MIT. [License](LICENSE).
+Please cite both original studies as well as this analysis. Sarti and colleagues collected [DivEMT, EMNLP 2022](https://aclanthology.org/2022.emnlp-main.532/) and [QE4PE, TACL 2025](https://aclanthology.org/2025.tacl-1.64/). Original inputs remain under their upstream terms. See [DivEMT](https://huggingface.co/datasets/GroNLP/divemt) and [QE4PE](https://huggingface.co/datasets/gsarti/qe4pe). The report and original derived statistics are CC BY 4.0 to the extent of the author’s rights. Code is MIT. [License](NOTICE.md).
 
 Musa Emin Ozdem directed the research, reviewed the main DivEMT estimates and accepts responsibility for interpretation. OpenAI Codex agents proposed and documented the operational analysis, implemented and ran it, checked sources, prepared the figures and drafted the report. This is an exploratory technical report. No independent human replication or peer review is claimed.
 
 **Replication invitation.** Localization teams can test the comparison on a consented, de-identified workload with separate document and segment clocks. A useful report gives the clock definition, inclusion rule, unit of allocation, aggregate gap and whether it changes sign. Please open an issue with aggregate results or a minimal synthetic example. Keep client text, raw logs and worker identities private.
+
+[Software license](LICENSE) · [Rights and attribution for other materials](NOTICE.md)
