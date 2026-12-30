@@ -7,6 +7,10 @@
 
 A Dutch draft came back without a single change in the four sentences retained for analysis. The clock showed 230 seconds. Counting edits alone assigns that file no time, yet edits came closer than source words across its batch. This repository lets you check that apparent contradiction and find the smallest shifts that would change the ranking.
 
+## What happens when sessions have a deadline?
+
+In a [separate English–Spanish study](external/README.md), 89 of 143 sessions reached the 45-minute limit. Equal time per file came closest overall (2.41% error). In the 54 sessions below the limit, the blend came closest (6.69%). The comparison uses existing public records. No partner trial has taken place.
+
 ## Which rule wins when the clock changes?
 
 [Follow-up analysis and checks](followup/README.md) · [Companion essay](https://musaeminozdem.com/writing/four-sentences-no-changes)
