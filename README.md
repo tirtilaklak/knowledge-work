@@ -11,6 +11,8 @@ A Dutch draft came back without a single change in the four sentences retained f
 
 [Follow-up analysis and checks](followup/README.md) · [Companion essay](https://musaeminozdem.com/writing/four-sentences-no-changes)
 
+The new [language and document splits](followup/README.md#holding-out-both-a-language-and-its-source-files) test which allocation rules travel across the public records. [Run the local trial example](followup/prospective.md) to see how a clock reversal affects a proposed project charge. The example uses fictional data.
+
 The plan records a same-day freeze. Its timestamp cannot establish which results the analysts had seen.
 
 OpenAI Codex agents prepared the follow-up for Musa Emin Ozdem. It has not had independent human review. The linked paper records the original contributions.

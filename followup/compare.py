@@ -59,7 +59,8 @@ def process_counts(path, div):
             key = (r['lang_id'] + '-' + r['task_type'], int(r['doc_id']))
             fields = {k: int(r[k]) for k in PROCESS}
             fields.update(seconds=F(int(r['event_time']), 1000), words=int(r['src_len_wrd']),
-                          edits=F(r['tot_edits']))
+                          edits=F(r['tot_edits']), editing=F(r['edit_time']),
+                          capped=F(min(300000, int(r['event_time'])), 1000))
             require(min(fields.values()) >= 0, 'Negative DivEMT measurement')
             rows.append((key, r['item_id'], fields))
     grouped = defaultdict(Counter)
@@ -71,7 +72,7 @@ def process_counts(path, div):
     require(len(dropped) == 17 and kept == 4956 and grouped.keys() == div.keys(), 'DivEMT coverage')
     for key, row in div.items():
         require(all(grouped[key][k] == v for k, v in row.items()), 'DivEMT disagreement')
-        row.update({k: grouped[key][k] for k in PROCESS})
+        row.update({k: grouped[key][k] for k in PROCESS + ('editing', 'capped')})
 
 
 def allocate(rows, fields=('words', 'edits')):

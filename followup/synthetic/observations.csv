@@ -1,0 +1,5 @@
+team,batch,document,active_s,software_s,quality_fail
+alpha,b1,d1,300,250,0
+alpha,b1,d2,300,350,0
+beta,b2,d3,30,36,0
+beta,b2,d4,30,24,0

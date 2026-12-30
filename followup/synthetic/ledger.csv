@@ -1,0 +1,5 @@
+team,batch,document,project,current,words,edits,pauses_1s
+alpha,b1,d1,p1,1,80,2,4
+alpha,b1,d2,p2,3,20,8,5
+beta,b2,d3,p1,3,50,0,0
+beta,b2,d4,p2,2,50,0,0
