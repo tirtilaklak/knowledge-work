@@ -1,0 +1,9 @@
+# Reading the anonymized log
+
+The [authors’ file guide](https://github.com/Unbabel/translator2vec/blob/b3a20ed100c3f7b615c45266707434288ccf46ab/readme.md) calls each .time value a job duration. The [paper, pp. 45–46](https://aclanthology.org/W19-6605.pdf#page=3), describes W entries in seconds. The job file has no stated unit. On the first five training rows per language, interpreting 1,000 job units as one second placed all ten sums of waits within 2.2% of the job times. Treat that scale as inferred. Report error as a share and preserve the raw units. Compare exact equality with 1,000 times each sum of waits. Also report agreement to within 5% of the job time.
+
+The training W entries are integers. The 0.3, 0.5 and 1 second thresholds therefore give identical counts. Retain all three and break ties as planned. Keep zero waits in the all-W rule. Use the log's existing entries, including any initial waits. Align the three files by row as supplied. Verify total counts against Table 3 of the paper. The release has no common job key for confirming order independently.
+
+Add two checks before looking at test outcomes. For each language, rotate each editor's outcome vector by one job in archive order, pairing the first job's counts with the second job's time and wrapping at the end. This breaks the exact job pairing while preserving editor totals. Also cap each job time at 300,000 units before summing a new total for that batch. Keep the original choices and event counts in both checks. Neither change recovers active time.
+
+For verification, divide the eligible batches into five groups by decreasing number of jobs, breaking ties by first appearance. Put one batch into each group in turn. Publish group totals and sums of batch errors, suppressing all editor and job identifiers. No rule uses group membership.

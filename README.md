@@ -7,6 +7,8 @@
 
 **[Try a two-minute decision](https://sciencetostartup.com/research/tools/participate/review-time/)** How should an editor divide the time? This voluntary exercise uses a fictional case. Adults may try it once and keep their answer private.
 
+**[Does the one-second rule travel?](followup/transfer-check/)** Across 19,154 translation jobs, combining action counts with waits of at least ten seconds beat counting one-second waits in both languages. The combined rule used training data from the other language.
+
 [Read the nine-page report](paper/paper.pdf) · [Research page](https://sciencetostartup.com/research/economically-valuable-knowledge-work/) · [Aggregate data](https://huggingface.co/datasets/muse26/translation-review-time) · [Report DOI](https://doi.org/10.5281/zenodo.25777078)
 
 A Dutch draft came back without a single change in the four sentences retained for analysis. The clock showed 230 seconds. Counting edits alone assigns that file no time, yet edits came closer than source words across its batch. This repository lets you check that apparent contradiction and find the smallest shifts that would change the ranking.
