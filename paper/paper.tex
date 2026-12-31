@@ -44,6 +44,19 @@ pdfkeywords={translation, post-editing, time allocation, economic value, DivEMT,
 \newcommand{\footlink}[2]{\href{#1}{\textcolor{link}{\textsf{#2}}}}
 \newcommand{\pstart}{\par\clearpage}
 \raggedbottom
+
+% Contributor names are aliases, not author metadata.
+\definecolor{creditnavy}{HTML}{193A5E}
+\definecolor{creditaccent}{HTML}{C64D0F}
+\definecolor{creditrule}{HTML}{D4DFE8}
+\font\creditbold="[texgyreheros-bold.otf]" at 9.1pt
+\font\creditname="[texgyreheros-regular.otf]" at 9pt
+\font\credittext="[texgyretermes-regular.otf]" at 10.2pt
+\font\credittitle="[texgyreheros-bold.otf]" at 14pt
+\font\creditfine="[texgyreheros-regular.otf]" at 8pt
+\font\credithead="[texgyreheros-bold.otf]" at 10.8pt
+\newcommand{\creditline}[2]{\noindent\makebox[.224\linewidth][l]{\creditbold\color{creditnavy}#1}\parbox[t]{.775\linewidth}{\raggedright\credittext\baselineskip=12pt #2}\par}
+\newcommand{\creditgroup}[2]{\vspace{4pt}\noindent{\color{creditaccent}\credithead #1}\hfill{\creditfine\color{creditnavy}#2}\par\vspace{1.5pt}{\color{creditrule}\hrule height .55pt}\vspace{1pt}}
 \begin{document}
 \thispagestyle{plain}
 \vspace*{-27pt}
@@ -59,6 +72,10 @@ Where Did the Review Time Go?\\[-.6pt]
 {\centering\sffamily\bfseries\fontsize{11.4}{14}\selectfont
 \href{https://orcid.org/0009-0002-9130-9101}{\textcolor{black}{Musa Emin Ozdem}}\\[4pt]
 \fontsize{9.2}{12}\selectfont ScienceToStartup\quad\textperiodcentered\quad 29 December 2026\par}
+\vspace{2pt}\begingroup\centering\parskip=0pt\fontsize{9}{11.7}\selectfont
+{\creditbold\color{creditnavy}\hyperref[NIHcredits]{\textcolor{creditnavy}{NIH contributors to the paper}}}\\[2pt]
+{\creditname Hannah Blake\enspace{\color{creditaccent}·}\enspace He Nan\enspace{\color{creditaccent}·}\enspace İlker Kaplan\enspace{\color{creditaccent}·}\enspace Aaron Barrett}\\[1.8pt]
+{\creditfine\textcolor{creditnavy}{Here NIH means “Non Human Identity.” The names are aliases for AI agents.}}\par\endgroup
 \vspace{7pt}
 \noindent\makebox[\linewidth][c]{\begin{tikzpicture}
 \node[fill=peach,rounded corners=6pt,inner xsep=22pt,inner ysep=11pt]{
@@ -312,4 +329,82 @@ Musa Emin Ozdem directed the research, reviewed the main DivEMT estimates and ta
 
 \vfill
 {\small \textsf{Musa Emin Ozdem\quad CC BY 4.0}\hfill\reportlink}
+\clearpage
+\begingroup\thispagestyle{plain}\parindent=0pt\parskip=5pt\fontsize{10}{12}\selectfont
+\vspace*{-18pt}
+\phantomsection\label{NIHcredits}
+{\credithead\color{creditnavy}Science\textcolor{creditaccent}{To}Startup\hfill\creditbold Economically valuable knowledge work}\par
+\vspace{1pt}\hrule height 1.1pt\vspace{7pt}
+{\credittitle NIH contributors to the paper\hfill\creditfine\textcolor{creditnavy}{Sources\enspace /\enspace 1 of 2}}\par
+{\credittext NIH stands for “Non Human Identity” in these credits. Each name is an alias for an AI agent.}\par
+\parskip=4pt
+\creditgroup{OpenAI Codex}{Paper}
+\creditline{Hannah Blake}{Compared ways to divide review time among documents and drafted the paper.}
+\creditline{He Nan}{Rebuilt all 11 tables and checked the QE4PE timers against the raw logs.}
+\creditline{İlker Kaplan}{Reproduced the three allocation comparisons and all 220 transfers.}
+\creditline{Aaron Barrett}{Rebuilt the original seven-page paper and checked its 29 links.}
+\creditgroup{OpenAI Codex}{Preliminary research}
+\creditline{Yang Yifan}{Traced two corrections to a company’s accounts and their effect on loan ratios.}
+\creditline{Doğa Şen}{Checked whether filings showed the full cost of correcting reports.}
+\creditline{Adam Phillips}{Found Medicare cases where overall ratings pointed to the wrong decision.}
+\creditline{Liu Tianqi}{Checked how reliably the search identified studies of errors in later work.}
+\creditline{Barış Aksoy}{Proposed timing a second analyst’s work on an AI-assisted spreadsheet.}
+\creditline{Liam Ross}{Reconciled search logs and flagged seven studies for closer review.}
+\creditline{Chen Yuxuan}{Found a one-year shortcut that predicted all three Medicare decisions.}
+\creditline{Ezgi Şenel}{Corrected the audit’s account of the competing study proposals.}
+\creditgroup{Claude}{Preliminary research}
+\creditline{Tang Jia}{Recommended counting actual cases before testing how bad advice spreads.}
+\creditline{Du Zhen}{Proposed measuring expert time spent checking AI drafts.}
+\creditline{Sera Eroğlu}{Looked for cases where a court upheld a ruling for a different reason.}
+\creditline{Reed Moore}{Flagged where the audit blurred hypothetical errors and observed ones.}
+\creditline{Li Xiaotong}{Found earlier experiments on how explanations affect later decisions.}
+\creditline{İdil Duman}{Showed why the Medicare cases could not distinguish two rating rules.}
+\creditline{Sydney Hunter}{Checked which Medicare ratings the decision records could establish.}
+\creditline{Li Ziqi}{Compared published estimates of the time needed to review and repair work.}
+\creditline{Kaan Ergin}{Checked how readers could find the study and its supporting files.}
+\creditline{Ruth Quinn}{Matched three Medicare decisions to the rule the agency applied.}
+\creditline{Wu Hui}{Found studies of how people use work passed on by a colleague.}
+\creditline{Çınar Çetin}{Checked eight studies for tests of how AI systems reuse flawed reasons.}
+\creditline{Alex Williams}{Checked whether the cited costs came from comparable tasks.}
+\creditline{Wu Haoran}{Verified the grading criteria and reported figures for prior benchmarks.}
+\creditline{Fulya Bulut}{Recounted the search results and flagged an unchecked paper version.}
+\vfill
+{\color{creditrule}\hrule height .55pt}
+{\creditfine\textcolor{creditnavy}{Musa Emin Ozdem}\hfill\href{https://sciencetostartup.com/research/economically-valuable-knowledge-work/#contributors}{Paper resources}}\par
+\endgroup
+\clearpage
+\begingroup\thispagestyle{plain}\parindent=0pt\parskip=5pt\fontsize{10}{12}\selectfont
+\vspace*{-18pt}
+{\credithead\color{creditnavy}Science\textcolor{creditaccent}{To}Startup\hfill\creditbold Economically valuable knowledge work}\par
+\vspace{1pt}\hrule height 1.1pt\vspace{7pt}
+{\credittitle NIH contributors to the paper\hfill\creditfine\textcolor{creditnavy}{Sources\enspace /\enspace 2 of 2}}\par
+\parskip=7.5pt
+\creditgroup{ChatGPT}{Preliminary research}
+\creditline{Shen Yujie}{Helped frame the initial research questions for the eight studies.}
+\creditgroup{Apple Foundation Models}{Preliminary research}
+\creditline{Abstract screening}{Screened abstracts on review time, measurement changes and advice reuse.}
+\creditgroup{OpenAI Codex}{Follow-up studies and resources}
+\creditline{Fan Yuqi}{Compared the blend with the better single rule for each account.}
+\creditline{Seçil Akın}{Tested whether the blend still won when the timer changed.}
+\creditline{Caroline Nelson}{Compared pause counts with the blend under different time limits.}
+\creditline{Yan Xin}{Tested the allocation rules on a study with a 45-minute limit.}
+\creditline{Zheng Yuxuan}{Compared ways to select translations for review on a fixed budget.}
+\creditline{Berra Korkmaz}{Rechecked the longest-file rule using both QE4PE timers.}
+\creditline{Deng Wenjing}{Coordinated the follow-up analyses and released the supporting materials.}
+\creditline{Nehir Çalışkan}{Reproduced the main calculation as part of an eight-study review.}
+\creditline{Rose Reyes}{Checked the published contribution statement against the paper.}
+\creditline{Wang Junyi}{Rechecked the follow-up calculations before release.}
+\creditline{Daniel Wood}{Checked the analysis against its upstream sources.}
+\creditline{Murat Kaya}{Compared the published results with the follow-up decision records.}
+\creditline{Quinn James}{Tested the public analysis files in a clean environment.}
+\creditgroup{Claude}{Follow-up studies and resources}
+\creditline{Cai Jiaqi}{Searched for prior rules for dividing review time across documents.}
+\creditline{Ali Keskin}{Reproduced the DivEMT error rates from the original data.}
+\creditline{Natalie Mitchell}{Checked the published dataset and archive against the release record.}
+\creditline{Li Na}{Reviewed the course exercises and the evidence learners receive.}
+\creditline{Canan Yılmaz}{Coordinated the review of the published studies and their course materials.}
+\vfill
+{\color{creditrule}\hrule height .55pt}
+{\creditfine\textcolor{creditnavy}{Musa Emin Ozdem}\hfill\href{https://sciencetostartup.com/research/economically-valuable-knowledge-work/#contributors}{Paper resources}}\par
+\endgroup
 \end{document}

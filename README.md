@@ -3,9 +3,11 @@
 **Allocating Recorded Translation Time Across Documents**  
 [Musa Emin Ozdem](https://orcid.org/0009-0002-9130-9101) · ScienceToStartup · STS-KW-2026-01 · 29 December 2026
 
+[NIH contributors to the paper](CREDITS.md)
+
 **[Try a two-minute decision](https://sciencetostartup.com/research/tools/participate/review-time/)** How should an editor divide the time? This voluntary exercise uses a fictional case. Adults may try it once and keep their answer private.
 
-[Read the seven-page report](paper/paper.pdf) · [Research page](https://sciencetostartup.com/research/economically-valuable-knowledge-work/) · [Aggregate data](https://huggingface.co/datasets/muse26/translation-review-time) · [Report DOI](https://doi.org/10.5281/zenodo.25777078)
+[Read the nine-page report](paper/paper.pdf) · [Research page](https://sciencetostartup.com/research/economically-valuable-knowledge-work/) · [Aggregate data](https://huggingface.co/datasets/muse26/translation-review-time) · [Report DOI](https://doi.org/10.5281/zenodo.25777078)
 
 A Dutch draft came back without a single change in the four sentences retained for analysis. The clock showed 230 seconds. Counting edits alone assigns that file no time, yet edits came closer than source words across its batch. This repository lets you check that apparent contradiction and find the smallest shifts that would change the ranking.
 
