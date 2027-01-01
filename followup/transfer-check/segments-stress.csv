@@ -1,0 +1,13 @@
+language,against,omitted,comparisons,segment_remainder_wins,ties,losses,smallest_gain_pp,largest_gain_pp
+ita,match,account,12,12,0,0,2.9675966787,3.8366177165
+ita,match,document,46,46,0,0,2.9977248434,3.4301422667
+ita,union,account,12,12,0,0,0.3231180264,0.7103988520
+ita,union,document,46,46,0,0,0.4763579774,0.6353008790
+nld,match,account,12,12,0,0,3.1836465946,4.5828901021
+nld,match,document,46,46,0,0,3.8218910451,4.2754195053
+nld,union,account,12,12,0,0,0.6453598787,1.6473919551
+nld,union,document,46,46,0,0,1.2070877755,1.3894829467
+both,match,account,24,24,0,0,3.2766673501,4.0030836363
+both,match,document,46,46,0,0,3.4974641294,3.7956991078
+both,union,account,24,24,0,0,0.5966470386,1.0229652646
+both,union,document,46,46,0,0,0.8234087464,0.9433164840

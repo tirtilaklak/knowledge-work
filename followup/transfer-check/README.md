@@ -6,6 +6,8 @@ An editor knows how long a batch of translations took. To divide that time among
 
 Counting waits of at least one second failed the [planned test](plan.md) in both languages. This [DivEMT threshold](../README.md) had to beat four simple rules and at least tie a rule chosen on the other language’s training data. It beat the four in French alone and lost to the trained rule in both.
 
+**[What if the clock counts the same minute twice?](clocks.md)** In a separate archive, a document timer can run while several sentence timers overlap or while none runs. On 1,104 assignments, merging overlaps and dividing the remaining time by segment count left 4.59% of the time to move. The new comparison also checks what a manager could recover from two wait totals per job in Translator2Vec.
+
 ## What share of the recorded time would have to move?
 
 | Allocation rule | English to German | English to French |

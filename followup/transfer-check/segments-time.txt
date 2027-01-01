@@ -1,0 +1,2 @@
+2027-01-01T20:30:25Z
+7ec5696a4148ac7a10757fb0d79bdeb20f191aa47ab6c908f1cc13c28da8be8b  segments-plan.md

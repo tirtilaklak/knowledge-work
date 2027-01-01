@@ -7,6 +7,8 @@
 
 **[Try a two-minute decision](https://sciencetostartup.com/research/tools/participate/review-time/)** How should an editor divide the time? This voluntary exercise uses a fictional case. Adults may try it once and keep their answer private.
 
+**[Which files get the 20 hours the segment timers missed?](followup/transfer-check/clocks.md)** Across 1,104 QE4PE assignments, segment timers left 20.33 hours of document time uncovered. Merging overlaps and dividing only the remainder by segment count left 4.59% to reassign. Using the raw segment sums left 12.73%. These are two ways of dividing the same recorded hours.
+
 **[Does the one-second rule travel?](followup/transfer-check/)** Across 19,154 translation jobs, combining action counts with waits of at least ten seconds beat counting one-second waits in both languages. The combined rule used training data from the other language.
 
 [Read the nine-page report](paper/paper.pdf) · [Research page](https://sciencetostartup.com/research/economically-valuable-knowledge-work/) · [Aggregate data](https://huggingface.co/datasets/muse26/translation-review-time) · [Report DOI](https://doi.org/10.5281/zenodo.25777078)

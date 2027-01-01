@@ -21,6 +21,8 @@ jobs:
         run: |
           python3 -BO followup/transfer-check/check.py
           python3 -IBO followup/transfer-check/test_shuffle.py
+          python3 -IBO followup/transfer-check/test_intervals.py
+          python3 -IBO followup/transfer-check/segments.py
       - run: git diff --exit-code -- results
   replay:
     if: github.event_name == 'workflow_dispatch'
@@ -34,3 +36,7 @@ jobs:
         run: |
           python3 -IBO followup/transfer-check/transfer.py
           python3 -IBO followup/transfer-check/shuffle.py
+          python3 -IBO followup/transfer-check/intervals.py
+          python3 -IBO followup/transfer-check/match_total.py
+          python3 -IBO followup/transfer-check/radius.py
+          python3 -IBO followup/transfer-check/clock_recount.py
