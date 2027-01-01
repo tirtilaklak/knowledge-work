@@ -112,6 +112,7 @@ def direct(path, selected, results):
                 groups[ident].append((int(time), 1, edits, len(events)-len(waits)-1, len(waits),
                                       sum(v>=1 for v in waits),sum(waits),sum(v>=threshold for v in waits)))
             losses = defaultdict(list)
+            shuffled = defaultdict(list)
             exact = within = no_edits = no_edit_time = 0
             assigned = []
             diagnostic = next(r for r in table('clocks') if r['language']==lang)
@@ -132,6 +133,13 @@ def direct(path, selected, results):
                         no_edits += 1
                         no_edit_time += t
                         assigned.append(sum(time)*probability)
+                # Independent O(n²) comparison. Each other job is equally likely.
+                total = sum(time)
+                for method in x.RULES:
+                    assigned_times = [total*p for p in parts[method]]
+                    distance = math.fsum(abs(value - t) for i,value in enumerate(assigned_times)
+                                         for j,t in enumerate(time) if i != j)
+                    shuffled[method].append(distance / (2*(len(time)-1)))
                 cases = {'observed':time, 'rotate':time[1:]+time[:1], 'cap':[min(t,300000) for t in time]}
                 for case, clock in cases.items():
                     total = sum(clock)
@@ -142,6 +150,12 @@ def direct(path, selected, results):
                       ('exact','within_5pct','no_edits','no_edit_time')], 'Raw clock diagnostic')
             x.require(abs(math.fsum(assigned)-float(diagnostic['no_edit_assigned']))<1e-6,
                       'Raw no-edit allocation')
+            clock_total = int(diagnostic['time'])
+            for row in table('shuffle'):
+                if row['language'] == lang:
+                    computed = 100*math.fsum(shuffled[row['method']])/clock_total
+                    x.require(abs(computed - float(row['shuffled_pct'])) < 5.1e-11,
+                              'Raw shuffle comparison')
             for (case,method), pairs in losses.items():
                 result = results[lang,case,method]
                 pooled = 100*math.fsum(e for e,_ in pairs)/sum(t for _,t in pairs)
@@ -181,4 +195,4 @@ if __name__=='__main__':
     print('Verified local receipts, rule choices, aggregate arithmetic and edge cases.')
     if args.archive:
         direct(args.archive,selected,results)
-        print('Verified 42 raw test comparisons with a separate calculation.')
+        print('Verified 42 raw comparisons and 14 shuffle averages independently.')

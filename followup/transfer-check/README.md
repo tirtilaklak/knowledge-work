@@ -30,6 +30,25 @@ Using the [inferred clock unit](mapping.md), the [sum of waits](clocks.csv) came
 
 The log can help reconstruct its own clock. It supplies no independent measure of attention or basis for billing.
 
+**A synthetic billing example.** Two jobs each have one edit action and a 30-second wait that represents active work. The second also records a separate 60-second interruption. The summed waits match the recorded clock perfectly, at 30 and 90 seconds. Dividing the 60 active seconds in those proportions gives 15 to the first job and 45 to the second. The 50–50 blend of actions and long waits gives 25 and 35. Neither recovers the equal work we put into the example. [Run the example](test_shuffle.py) with `python3.11 -IB test_shuffle.py Shuffles.test_idle_time`.
+
+## Would the combined rule still beat the one-second rule if the times belonged to different jobs?
+
+*Additional analysis from 1 January 2027. OpenAI Codex prepared the calculation and tests for Musa Emin Ozdem.*
+
+Yes, on average. In a follow-up check, we reassigned times within each editor’s batch so every job received another job’s time. This preserves the batch total. We kept both rules fixed and averaged the errors over every such reassignment.
+
+| Combined rule’s advantage over the one-second rule | German | French |
+|---|---:|---:|
+| Recorded job times | 3.63 points | 4.26 points |
+| Reassigned job times | 1.08 points | 0.27 points |
+
+The advantage alone is weak evidence that the rule identified which jobs took longer. Its absolute error tells us more. Reassigning times raised the combined rule’s German error from 11.47% to 39.15% and its French error from 11.76% to 45.68%. Equal shares did better on both reassigned clocks.
+
+The [table](shuffle.csv) covers all seven rules. In a batch of *n* jobs, each job has *n* − 1 equally likely alternative times. The [calculation](shuffle.py) averages the excess over those choices using sorted times. Jobs with equal times still count separately. This is a diagnostic of alignment, without a claim that real jobs are interchangeable.
+
+Run `python3.11 -IB test_shuffle.py` offline for small examples that enumerate all allowed assignments. Run `python3.11 -IB shuffle.py` to verify the 14 averages from the original archive. With `--archive`, the existing `check.py` also checks every pair of distinct jobs using absolute errors.
+
 ## Reproduce
 
 Use Python 3.11 in this folder. The first command checks the [group totals](groups.csv) and training choices offline. The second downloads and verifies the [original archive](https://github.com/Unbabel/translator2vec/releases/tag/v1.0) by SHA-256 and rebuilds all five tables in memory for byte comparison.
@@ -44,3 +63,5 @@ Add `--archive /path/to/keystrokes_dataset.zip` to both for local replay, includ
 We saved the [plan](plan-time.txt) before download and the [mapping](mapping-time.txt) and [choices](choice-time.txt) before testing. The first run stopped on a negative wait. We [documented](exceptions-time.txt) how we kept [all three](exceptions.md) before scoring resumed. Local receipts cannot prove timing independently.
 
 This supplement accompanies Musa Emin Ozdem’s [Where Did the Review Time Go?](https://doi.org/10.5281/zenodo.25777078). OpenAI Codex agents wrote and checked the analysis and drafted this note. No independent human review is claimed.
+
+*1 January 2027. GPT-6.2 Sol and GPT-6.1 Terra reviewed selected passages and calculations. These automated checks add no independent human observations.*
