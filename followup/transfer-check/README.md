@@ -84,3 +84,7 @@ Against equal division, the net reduction in allocation error was 13.75 minutes 
 The check uses unrounded timers in the two pinned QE4PE tables and reports only aggregate comparisons. The same documents recur across accounts.
 
 Run `python3.11 -IBO decision_check.py` in this folder for the [offline calculation](decision_check.py). This exploratory check uses existing records. OpenAI Codex prepared it for Musa Emin Ozdem with input from GPT-6.2 Sol and GPT-6.1 Terra.
+
+### Reuse check
+
+The retrieval cross-check now uses equal shares for an all-zero count field, matching the original rule. If omitting a document leaves just one file with no covered intervals, the remaining file receives the whole clock. With several files and no coverage, merged shares remain undefined. The released counts are unchanged.

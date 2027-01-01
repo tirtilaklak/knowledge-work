@@ -7,6 +7,8 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from segments import inputs, score
 
+if score([(2, 2, 2, 0, 0, 1)], 1, False) != (2, {"union":0, "match":0, "by_segment":0}):
+    raise ValueError("Single remaining file must receive its entire clock")
 groups = inputs()
 clock = remaining = improvement = 0
 wins = Counter()

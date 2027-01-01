@@ -6,6 +6,12 @@ from math import fsum, isclose
 from audit import HERE, tables, require, priorities, choices, error
 
 
+def normalized(words, edits):
+    n = len(words)
+    require(n > 0 and len(edits) == n, "empty counts")
+    return (words if sum(words) else [1]*n, edits if sum(edits) else [1]*n)
+
+
 def replay():
     groups = defaultdict(list)
     with (HERE / '../../results/documents.csv').open() as f:
@@ -25,13 +31,15 @@ def replay():
             n, k = len(t), int(r['checks'])
             require(k == (int(r['budget_pct'])*n+99)//100, 'budget')
             # Normalize word and edit shares before taking their mean.
+            w,e = normalized(w,e)
             x = [(a/sum(w)+b/sum(e))/2 for a,b in zip(w,e)]
             g = [abs(a*sum(e)-b*sum(w)) for a,b in zip(w,e)]
             def score(pick):
                 keep = set(range(n))-set(pick)
                 residual = fsum(t) - fsum(t[i] for i in pick)
                 den = fsum(x[i] for i in keep)
-                pred = [residual*x[i]/den if i in keep else t[i] for i in range(n)]
+                pred = [(residual*x[i]/den if den else residual/len(keep))
+                        if i in keep else t[i] for i in range(n)]
                 require(isclose(fsum(pred), fsum(t)), 'ledger does not balance')
                 return 50*fsum(abs(a-b) for a,b in zip(t,pred))/fsum(t)
             for rule, order in [('largest',x), ('gap',g), ('words',w), ('edits',e)]:
@@ -77,6 +85,9 @@ def aggregate():
 
 
 def falsify():
+    w,e = normalized([0,0], [1,1])
+    require(w == e == [1,1] and error([1,3], priorities(w,e)["largest"], []) == 1,
+            "zero word fallback")
     for n in range(1, 10):
         for k in range(n+1):
             ranks = priorities([1]*n, [0]*n)

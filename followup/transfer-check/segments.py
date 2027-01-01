@@ -57,6 +57,11 @@ def score(g, units=1, all_rules=True):
     t.require(remainder>=0 and total>0, 'Negative remainder')
     def add(w):
         return [u+v for u,v in zip(net,split(w,remainder))]
+    # A one-document omission can leave no measured interval at all.
+    # The only remaining file must receive the total. For larger zero
+    # coverage groups we do not invent proportions.
+    if len(g) == 1 and not sum(net) and not all_rules:
+        return total, dict(union=F(0),match=F(0),by_segment=F(0))
     rules = dict(union=split(net,total),match=mt.predict(gross,net,total),by_segment=add(counts))
     if all_rules:
         rules.update(gross=split(gross,total),by_document=add([1]*len(g)),count=split(counts,total))
