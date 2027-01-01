@@ -35,8 +35,8 @@ def check_plan():
         x.require(grid==x.CANDIDATES, 'Candidate coverage')
         best = min(rows,key=lambda r: Decimal(r['pooled_pct']))
         x.require([r for r in rows if r['selected']=='1']==[best], 'Training selection')
-        selections[target] = (int(best['threshold_s']), best['base'], int(best['wait_pct'])/100)
-    x.require(selections=={'de':(10,'actions',0.75),'fr':(10,'actions',0.50)},'Chosen weights')
+        selections[target] = (int(best['threshold_s']), best['base'], F(int(best['wait_pct']),100))
+    x.require(selections=={'de':(10,'actions',F(3,4)),'fr':(10,'actions',F(1,2))},'Chosen weights')
     return selections
 
 
@@ -96,6 +96,34 @@ def offline():
     return results
 
 
+def eligible(groups):
+    """Keep zero-time jobs when their batch has a positive total."""
+    for items in groups:
+        if len(items) >= 2 and sum(row[0] for row in items) > 0:
+            yield items
+
+
+def normalize(v):
+    total = sum(v)
+    return [F(a,total) for a in v] if total else [F(1,len(v))]*len(v)
+
+
+def direct_loss(clock, shares):
+    total = sum(clock)
+    return sum(abs(t-total*p) for t,p in zip(clock,shares))/2
+
+
+def shuffled_loss(clock, shares):
+    """Compare every pair of different jobs on a common integer scale."""
+    total = sum(clock)
+    scale = math.lcm(*(p.denominator for p in shares))
+    assigned = [total*p.numerator*(scale//p.denominator) for p in shares]
+    actual = [t*scale for t in clock]
+    distance = sum(abs(v-t) for i,v in enumerate(assigned)
+                   for j,t in enumerate(actual) if i != j)
+    return F(distance,2*(len(clock)-1)*scale)
+
+
 def direct(path, selected, results):
     """Separate token scan and absolute errors, without using transfer.py's parser or scorer."""
     with x.load(path) as z:
@@ -116,55 +144,56 @@ def direct(path, selected, results):
             exact = within = no_edits = no_edit_time = 0
             assigned = []
             diagnostic = next(r for r in table('clocks') if r['language']==lang)
-            for items in groups.values():
-                if len(items)<2:
-                    continue
+            for items in eligible(groups.values()):
                 time, *vectors = zip(*items)
-                def normalize(v):
-                    return [a/sumv for a in v] if (sumv:=sum(v)) else [1/len(v)]*len(v)
+                total = sum(time)
                 names = ['equal','edits','actions','waits','one','duration','long']
                 parts = dict(zip(names,map(normalize,vectors)))
                 parts['transfer'] = [a*share+b*(1-share) for a,b in zip(parts['long'],parts['actions'])]
                 for t, edits, duration, probability in zip(time, vectors[1], vectors[5], parts['one']):
                     delta = abs(t-1000*duration)
                     exact += delta==0
-                    within += delta<=t/20
+                    within += 20*delta<=t
                     if edits==0:
                         no_edits += 1
                         no_edit_time += t
-                        assigned.append(sum(time)*probability)
+                        assigned.append(total*probability)
                 # Independent O(n²) comparison. Each other job is equally likely.
-                total = sum(time)
                 for method in x.RULES:
-                    assigned_times = [total*p for p in parts[method]]
-                    distance = math.fsum(abs(value - t) for i,value in enumerate(assigned_times)
-                                         for j,t in enumerate(time) if i != j)
-                    shuffled[method].append(distance / (2*(len(time)-1)))
+                    shuffled[method].append(shuffled_loss(time,parts[method]))
                 cases = {'observed':time, 'rotate':time[1:]+time[:1], 'cap':[min(t,300000) for t in time]}
                 for case, clock in cases.items():
                     total = sum(clock)
                     for method in x.RULES:
-                        diff = math.fsum(abs(t-total*p) for t,p in zip(clock,parts[method]))/2
+                        diff = direct_loss(clock,parts[method])
                         losses[case,method].append((diff,total))
             x.require([exact,within,no_edits,no_edit_time]==[int(diagnostic[k]) for k in
                       ('exact','within_5pct','no_edits','no_edit_time')], 'Raw clock diagnostic')
-            x.require(abs(math.fsum(assigned)-float(diagnostic['no_edit_assigned']))<1e-6,
+            x.require(abs(sum(assigned)-F(diagnostic['no_edit_assigned']))<F('1e-6'),
                       'Raw no-edit allocation')
             clock_total = int(diagnostic['time'])
             for row in table('shuffle'):
                 if row['language'] == lang:
-                    computed = 100*math.fsum(shuffled[row['method']])/clock_total
-                    x.require(abs(computed - float(row['shuffled_pct'])) < 5.1e-11,
+                    computed = 100*sum(shuffled[row['method']])/clock_total
+                    x.require(abs(computed - F(row['shuffled_pct'])) < F('5.1e-11'),
                               'Raw shuffle comparison')
             for (case,method), pairs in losses.items():
                 result = results[lang,case,method]
-                pooled = 100*math.fsum(e for e,_ in pairs)/sum(t for _,t in pairs)
-                macro = 100*math.fsum(e/t for e,t in pairs)/len(pairs)
-                x.require(abs(pooled-float(result['pooled_pct']))<5.01e-7 and
-                          abs(macro-float(result['macro_pct']))<5.01e-7, 'Raw scoring discrepancy')
+                pooled = 100*sum(e for e,_ in pairs)/sum(t for _,t in pairs)
+                macro = 100*sum(e/t for e,t in pairs)/len(pairs)
+                x.require(abs(pooled-F(result['pooled_pct']))<F('5.01e-7') and
+                          abs(macro-F(result['macro_pct']))<F('5.01e-7'), 'Raw scoring discrepancy')
 
 
 def examples():
+    groups = [[(0,), (0,)], [(1,), (3,)], [(0,), (4,)], [(9,)]]
+    x.require(list(eligible(groups))==groups[1:3],'Batch eligibility including zero-time jobs')
+    x.require(direct_loss([1,3],normalize([0,0]))==1,'No-action batch')
+    x.require(direct_loss([1,48],normalize([1,48]))==0,'Exact proportional allocation')
+    large = [2**53+1,2**53-1]
+    x.require(direct_loss(large,normalize([1,1]))==1,'Exact large job times')
+    x.require(shuffled_loss(large,normalize([1,1]))==1,'Exact large shuffled times')
+    x.require(shuffled_loss([1,48],normalize([1,48]))==47,'Distinct-job averaging')
     row = x.parse(b'W:0\tW:1\tW:10\tW:-2\tMC:8\tBD:t\tR:t\tS:None')
     x.require([row[k] for k in ('one','actions','edits','duration','waits',0,10)]==[2,3,2,9000,4,3,1],
               'Action definitions')
