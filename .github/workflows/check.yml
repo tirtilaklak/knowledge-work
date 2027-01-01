@@ -15,6 +15,7 @@ jobs:
       - run: sha256sum -c SHA256SUMS
       - run: python3 -B -m unittest discover -s tests -v
       - run: python3 -B src/margin.py
+      - run: python3 -IB followup/transfer-check/omit_document.py
       - name: Verify the decision comparison
         run: python3 -IBO followup/transfer-check/decision_check.py
       - name: Check the decision analysis

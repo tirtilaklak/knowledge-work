@@ -88,3 +88,13 @@ Run `python3.11 -IBO decision_check.py` in this folder for the [offline calculat
 ### Reuse check
 
 The retrieval cross-check now uses equal shares for an all-zero count field, matching the original rule. If omitting a document leaves just one file with no covered intervals, the remaining file receives the whole clock. With several files and no coverage, merged shares remain undefined. The released counts are unchanged.
+
+## Would one unusual document explain the difference?
+
+We removed the same document from every account and recalculated the available clock and both rules on the other 45 documents. We did this once for each of the 46 document IDs. Distributing uncovered time by segment count came closer to the document timers than dividing it equally in all 46 pooled comparisons. The advantage ranged from 0.118 to 0.221 percentage points of the remaining clock. It also held within each language. The smallest margins were 0.117 points for Italian and 0.104 for Dutch.
+
+The sets overlap. These are 46 ways to check one archive. They do not represent 46 independent replications. Individual accounts still differ. We do not know how much time the editors spent actively reviewing.
+
+Run `python3.11 -IB omit_document.py` here to recalculate the [complete and reduced comparisons](document-omissions.csv) from the two published tables. The script measures the excess assigned to documents above their timer totals. Because each rule distributes the same total, this equals half the sum of the absolute errors.
+
+*Exploratory follow-up, 1 January 2027. OpenAI Codex prepared this check for Musa Emin Ozdem after a suggestion from GPT-6.1 Terra. No new human judgments enter the comparison.*
