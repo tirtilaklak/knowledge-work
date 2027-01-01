@@ -67,3 +67,20 @@ We saved the [plan](plan-time.txt) before download and the [mapping](mapping-tim
 This supplement accompanies Musa Emin Ozdem’s [Where Did the Review Time Go?](https://doi.org/10.5281/zenodo.25777078). OpenAI Codex agents wrote and checked the analysis and drafted this note. No independent human review is claimed.
 
 *1 January 2027. GPT-6.2 Sol and GPT-6.1 Terra reviewed selected passages and calculations. These automated checks add no independent human observations.*
+
+## Which accounts matched the document timers more closely?
+
+Choosing a rule depends on what the team already does. Distributing uncovered time by segment count beat merged shares in 20 accounts. It beat an equal split of the remainder in 15. Comparing the two lists gives a more useful result. **The segment rule matched the document timers more closely than both alternatives in 13 of 24 accounts.**
+
+| Segment-count allocation | Accounts |
+| --- | ---: |
+| Beat both alternatives | 13 |
+| Beat only merged shares | 7 |
+| Beat only an equal split of the remainder | 2 |
+| Beat neither | 2 |
+
+Against equal division, the net reduction in allocation error was 13.75 minutes across 1,104 assignments. That amounts to 0.170 percentage points of the full clock, or 1.127 points of the uncovered time. Both rules keep the same covered intervals. The smaller denominator isolates the time they divide differently. **Those 13.75 minutes measure an allocation difference. We have no evidence of a time saving.**
+
+The check uses unrounded timers in the two pinned QE4PE tables and reports only aggregate comparisons. The same documents recur across accounts.
+
+Run `python3.11 -IBO decision_check.py` in this folder for the [offline calculation](decision_check.py). This exploratory check uses existing records. OpenAI Codex prepared it for Musa Emin Ozdem with input from GPT-6.2 Sol and GPT-6.1 Terra.
